@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le jeu des départements !</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Le jeu des départements</h1>
+        <p>Un nombre et un département à retrouver parmi les 101 départements français</p>
+    </header>
+    <main>
+        <section class="question">
+            <p>Quel département a pour code départemental le<span class="numero">00</span>?</p>
+            <form><input type="text" id="reponse" placeholder="Entrez votre réponse ici">
+            <button id="valider" type="submit">Valider ma réponse</button></form>
+            <p id="resultat"></p>
+        </section>
+        <section class="score">
+            <h2>Score</h2>
+            <p><span class="correcte">0</span> / <span class="total">0</span></p>
+        </section>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>

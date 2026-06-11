@@ -1,0 +1,94 @@
+:root {
+  --fond: #F5EFD8;
+  --bleu: #1D4E89;
+  --rouge: #A63A3A;
+  --noir: #2B2B2B;
+  --beige: #D8C8A8;
+  --textetitre: Georgia, serif;
+  --texte: Arial, sans-serif;
+}
+
+*{
+    margin: auto;
+    padding: 16px;
+    text-align: center;
+}
+
+body::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("./img/carte_fond.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 70%;
+    opacity: 0.08;
+    z-index: -1;
+}
+
+body{
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: var(--fond);
+    font-family: var(--texte);
+    color: var(--noir);
+}
+
+header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1,h2{
+    font-family: var(--textetitre);
+    color: var(--bleu);
+    font-size: 3rem;
+}
+
+p{
+    color: var(--beige);
+    font-size: 1.5rem;
+}
+
+main p{
+    color: var(--rouge);
+    font-size: 2.5rem;
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+input{
+    background: transparent;
+    border:none;
+    border-bottom:3px solid var(--bleu);
+    width:300px;
+    font-size:1.5rem;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+button{
+    padding: 12px 24px;
+    border: 2px solid var(--bleu);
+    background-color: var(--bleu);
+    color: var(--beige);
+    cursor: pointer;
+    font-family: var(--texte);
+}
+
+button:hover{
+    opacity: 0.9;
+}
