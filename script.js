@@ -130,13 +130,13 @@ bouton.addEventListener("click", function(event) {
 
     if (champReponse.value === departementChoisi.nom) {
         resultatJS.textContent = "Bonne réponse !";
-        bonneReponse = bonneReponse++;
+        bonneReponse = bonneReponse + 1;
     } else {
         resultatJS.textContent =
         `Mauvaise réponse, la bonne réponse était ${departementChoisi.nom} !`;
     }
 
-    totalQuestions = totalQuestions++ ;
+    totalQuestions = totalQuestions + 1 ;
     correcteHTML.textContent = bonneReponse;
     totalHTML.textContent = totalQuestions;
 
